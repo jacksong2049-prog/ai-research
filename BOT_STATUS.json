@@ -1,9 +1,9 @@
 {
-  "lastCheck": "2026-11-29T06:19:58.675Z",
-  "successRate": "45%",
+  "lastCheck": "2026-11-29T20:06:19.953Z",
+  "successRate": "40%",
   "totalRuns": 20,
-  "successRuns": 9,
-  "failureRuns": 11,
+  "successRuns": 8,
+  "failureRuns": 12,
   "openIssues": 1,
   "openPRs": 1,
   "mergeablePRs": 0,
